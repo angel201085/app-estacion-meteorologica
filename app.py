@@ -8,7 +8,7 @@ page_icon="⛅"
 st.title("⛅ Mi estación meteorológica")
 st.write("Datos actuales de nuestra estación.")
 # Pega aquí la dirección de TU servidor de Render
-URL_API = "https://CAMBIA-ESTO.onrender.com/api/estado"
+URL_API = "https://servidor-estacion-meteorologica-iw73.onrender.com/api/estado"
 
 # Esta función pide los datos al servidor
 def obtener_datos():
