@@ -13,7 +13,6 @@ URL_API = "https://servidor-estacion-meteorologica-iw73.onrender.com/api/estado"
 # Esta función pide los datos al servidor
 def obtener_datos():
 try:
-^
 respuesta = requests.get(URL_API, timeout=20)
 respuesta.raise_for_status()
 return respuesta.json()
